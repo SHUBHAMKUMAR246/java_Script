@@ -1,0 +1,15 @@
+body{
+    font-family: Arial,sans-serf;
+    padding: 2rem;
+}
+input{
+    display: block;
+    margin-bottom:1rem;
+    padding:0.5rem;
+    width: 250px;
+}
+#message{
+    color:red;
+    font-weight: bold;
+
+}
